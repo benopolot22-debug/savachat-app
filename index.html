@@ -112,10 +112,9 @@ function ensureSupabase(){
   if(supabaseLoadPromise)return supabaseLoadPromise;
   supabaseLoadPromise=(async()=>{
     const sources=[
-      'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js',
-      'https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js',
-      'https://cdnjs.cloudflare.com/ajax/libs/supabase/2.49.1/umd/supabase.min.js'
-    ];
+      'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js',
+'https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.min.js',
+'https://esm.sh/@supabase/supabase-js@2/dist/umd/supabase.js'
     for(const src of sources){
       try{
         await new Promise((resolve,reject)=>{
